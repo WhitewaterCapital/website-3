@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-12T05:25:46.137579",
-  "as_of": "2026-12-12",
+  "generated_at": "2026-12-13T04:02:16.250601",
+  "as_of": "2026-12-13",
   "state_vector": {
     "schema_version": "1.0.0",
     "element_order": [
@@ -14,7 +14,7 @@
       "slippage",
       "liquidity"
     ],
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "volatility": {
       "available": true,
       "value": 0.17463409555297138,
