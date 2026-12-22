@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-21T13:20:40.847274+00:00",
+  "generated_at": "2026-12-22T09:59:15.663392+00:00",
   "as_of": "2026-07-10T11:29:00",
   "watchlist": [
     "AAPL",
@@ -15,20 +15,20 @@
   "readings": [
     {
       "ticker": "AAPL",
-      "chaos_index": 0.1302,
+      "chaos_index": 0.1901,
       "state_label": "calm",
       "components": {
         "volatility_ratio": {
           "available": true,
-          "value": 0.6932
+          "value": 1.0864
         },
         "volume_surprise": {
           "available": true,
-          "value": 0.4429
+          "value": 0.1548
         },
         "range_spread_deterioration": {
           "available": true,
-          "value": 2.3265,
+          "value": 2.8478,
           "spread_bps": {
             "available": false,
             "value": null
@@ -36,49 +36,49 @@
         },
         "cross_sectional_dispersion": {
           "available": true,
-          "value": 0.000899
+          "value": 0.001626
         },
         "correlation_shift": {
           "available": true,
-          "value": 0.0697
+          "value": -0.0391
         },
         "order_flow_imbalance": {
           "available": true,
-          "value": -0.6022,
+          "value": -0.2209,
           "method": "tick_rule_bar_close"
         },
         "jump_indicator": {
           "available": true,
-          "relative_jump": -0.046,
-          "z_stat": -0.4566
+          "relative_jump": -0.1137,
+          "z_stat": -1.0387
         },
         "novelty": {
           "available": false,
           "value": null
         }
       },
-      "directional_probability": 0.4601,
+      "directional_probability": 0.5471,
       "calibrated": true,
       "abstain": true,
-      "uncertainty": 0.0501,
+      "uncertainty": 0.0204,
       "as_of": "2026-07-10T11:29:00"
     },
     {
       "ticker": "MSFT",
-      "chaos_index": 0.2066,
+      "chaos_index": 0.2574,
       "state_label": "calm",
       "components": {
         "volatility_ratio": {
           "available": true,
-          "value": 1.7151
+          "value": 1.0878
         },
         "volume_surprise": {
           "available": true,
-          "value": -1.3889
+          "value": 1.5989
         },
         "range_spread_deterioration": {
           "available": true,
-          "value": 7.8656,
+          "value": 6.9883,
           "spread_bps": {
             "available": false,
             "value": null
@@ -86,49 +86,49 @@
         },
         "cross_sectional_dispersion": {
           "available": true,
-          "value": 0.000899
+          "value": 0.001626
         },
         "correlation_shift": {
           "available": true,
-          "value": 0.0697
+          "value": -0.0391
         },
         "order_flow_imbalance": {
           "available": true,
-          "value": -0.2054,
+          "value": 0.1888,
           "method": "tick_rule_bar_close"
         },
         "jump_indicator": {
           "available": true,
-          "relative_jump": -0.026,
-          "z_stat": -0.2583
+          "relative_jump": 0.0689,
+          "z_stat": 0.6844
         },
         "novelty": {
           "available": false,
           "value": null
         }
       },
-      "directional_probability": 0.5204,
+      "directional_probability": 0.4596,
       "calibrated": true,
       "abstain": true,
-      "uncertainty": 0.101,
+      "uncertainty": 0.0275,
       "as_of": "2026-07-10T11:29:00"
     },
     {
       "ticker": "NVDA",
-      "chaos_index": 0.1983,
+      "chaos_index": 0.2432,
       "state_label": "calm",
       "components": {
         "volatility_ratio": {
           "available": true,
-          "value": 1.0785
+          "value": 1.3709
         },
         "volume_surprise": {
           "available": true,
-          "value": -1.8937
+          "value": -0.1196
         },
         "range_spread_deterioration": {
           "available": true,
-          "value": 5.9862,
+          "value": 22.7054,
           "spread_bps": {
             "available": false,
             "value": null
@@ -136,49 +136,49 @@
         },
         "cross_sectional_dispersion": {
           "available": true,
-          "value": 0.000899
+          "value": 0.001626
         },
         "correlation_shift": {
           "available": true,
-          "value": 0.0697
+          "value": -0.0391
         },
         "order_flow_imbalance": {
           "available": true,
-          "value": 0.6037,
+          "value": 0.1332,
           "method": "tick_rule_bar_close"
         },
         "jump_indicator": {
           "available": true,
-          "relative_jump": -0.1144,
-          "z_stat": -1.1352
+          "relative_jump": -0.07,
+          "z_stat": -0.6949
         },
         "novelty": {
           "available": false,
           "value": null
         }
       },
-      "directional_probability": 0.5421,
+      "directional_probability": 0.5205,
       "calibrated": true,
       "abstain": true,
-      "uncertainty": 0.0592,
+      "uncertainty": 0.0795,
       "as_of": "2026-07-10T11:29:00"
     },
     {
       "ticker": "SPY",
-      "chaos_index": 0.2393,
+      "chaos_index": 0.2464,
       "state_label": "calm",
       "components": {
         "volatility_ratio": {
           "available": true,
-          "value": 0.2706
+          "value": 0.9138
         },
         "volume_surprise": {
           "available": true,
-          "value": -1.3131
+          "value": 2.0966
         },
         "range_spread_deterioration": {
           "available": true,
-          "value": 3.3505,
+          "value": 8.1803,
           "spread_bps": {
             "available": false,
             "value": null
@@ -186,49 +186,49 @@
         },
         "cross_sectional_dispersion": {
           "available": true,
-          "value": 0.000899
+          "value": 0.001626
         },
         "correlation_shift": {
           "available": true,
-          "value": 0.0697
+          "value": -0.0391
         },
         "order_flow_imbalance": {
           "available": true,
-          "value": 0.2139,
+          "value": 0.2134,
           "method": "tick_rule_bar_close"
         },
         "jump_indicator": {
           "available": true,
-          "relative_jump": 0.83,
-          "z_stat": 6.8801
+          "relative_jump": 0.0036,
+          "z_stat": 0.0356
         },
         "novelty": {
           "available": false,
           "value": null
         }
       },
-      "directional_probability": 0.4925,
+      "directional_probability": 0.4742,
       "calibrated": true,
       "abstain": true,
-      "uncertainty": 0.0497,
+      "uncertainty": 0.0581,
       "as_of": "2026-07-10T11:29:00"
     },
     {
       "ticker": "QQQ",
-      "chaos_index": 0.0906,
+      "chaos_index": 0.1991,
       "state_label": "calm",
       "components": {
         "volatility_ratio": {
           "available": true,
-          "value": 0.974
+          "value": 1.028
         },
         "volume_surprise": {
           "available": true,
-          "value": 0.5685
+          "value": -0.2787
         },
         "range_spread_deterioration": {
           "available": true,
-          "value": 1.5228,
+          "value": 4.348,
           "spread_bps": {
             "available": false,
             "value": null
@@ -236,31 +236,31 @@
         },
         "cross_sectional_dispersion": {
           "available": true,
-          "value": 0.000899
+          "value": 0.001626
         },
         "correlation_shift": {
           "available": true,
-          "value": 0.0697
+          "value": -0.0391
         },
         "order_flow_imbalance": {
           "available": true,
-          "value": -0.1201,
+          "value": -0.214,
           "method": "tick_rule_bar_close"
         },
         "jump_indicator": {
           "available": true,
-          "relative_jump": -0.1611,
-          "z_stat": -1.3213
+          "relative_jump": 0.0642,
+          "z_stat": 0.6373
         },
         "novelty": {
           "available": false,
           "value": null
         }
       },
-      "directional_probability": 0.4864,
+      "directional_probability": 0.5068,
       "calibrated": true,
       "abstain": true,
-      "uncertainty": 0.0652,
+      "uncertainty": 0.0325,
       "as_of": "2026-07-10T11:29:00"
     }
   ]
