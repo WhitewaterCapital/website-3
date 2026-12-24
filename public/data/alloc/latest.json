@@ -1,8 +1,8 @@
 {
   "schema_version": "0.1.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-23T15:28:52.019537+00:00",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T09:48:40.458468+00:00",
+  "as_of": "2026-12-24",
   "config": {
     "prior_pseudo_obs": 60.0,
     "uncertainty_penalty": 1.0,
